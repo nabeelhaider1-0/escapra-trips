@@ -1,0 +1,25 @@
+/* Google Font Family */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+/* Tailwind Setup import */
+@import "tailwindcss";
+
+/* body {
+    overflow-x: hidden;
+} */
+
+/* Root Variables */
+@theme {
+  --font-primary: Manrope;
+  --font-secondary: Kalam;
+  --font-quote: Inter;
+  --color-primary: #ff5015;
+  --color-primary-light: #ffebe4;
+  --color-secondary: #ffffff;
+  --color-darki: #343434;
+  --color-heading: #052460;
+  --color-heading-light: #475467;
+  --color-borderColor: #eaecf0;
+  --color-background404: #f1f1f1;
+}
